@@ -1,0 +1,8 @@
+portfolio,breach_rate,weeks,independent_years
+"Example exporter (EUR; long USD, GBP)",0.0375,1147,22
+"EUR home, long USD",0.034,1147,22
+"EUR home, short USD",0.0976,1147,22
+"GBP home, long USD",0.0087,1147,22
+"CHF home, long EUR",0.1125,1147,22
+"SEK home, long EUR + USD",0.027,1147,22
+"EUR home, long BRL",0.0567,1147,22

@@ -11,9 +11,10 @@ import { Menu, X } from "lucide-react";
 const navLinks = [
   { href: "/", label: "Home" },
   { href: "/strategy", label: "Strategy" },
-  { href: "/risk", label: "Risk & Governance" },
+  { href: "/risk", label: "Risk" },
+  { href: "/fx-exposure", label: "FX Calculator" },
   { href: "/academy", label: "Academy" },
-  { href: "/macro-museum", label: "Macro Museum" },
+  { href: "/macro-museum", label: "Museum" },
   { href: "/about", label: "About" },
 ];
 
@@ -83,7 +84,7 @@ export default function Navigation() {
             </Link>
 
             {/* Desktop Nav */}
-            <div className="hidden lg:flex items-center gap-8">
+            <div className="hidden lg:flex items-center gap-5 xl:gap-8">
               {navLinks.map((link) => (
                 <Link key={link.href} href={link.href}>
                   <span
@@ -97,7 +98,7 @@ export default function Navigation() {
 
             {/* CTA + Mobile Toggle */}
             <div className="flex items-center gap-3">
-              <Link href="/waitlist" className="hidden md:block">
+              <Link href="/waitlist" className="hidden md:block lg:hidden xl:block">
                 <button
                   className="text-xs font-semibold px-4 py-2 transition-colors duration-200"
                   style={{

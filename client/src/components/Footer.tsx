@@ -54,6 +54,7 @@ export default function Footer() {
                 { href: "/", label: "Home" },
                 { href: "/strategy", label: "Strategy" },
                 { href: "/risk", label: "Risk & Governance" },
+                { href: "/fx-exposure", label: "FX Calculator" },
                 { href: "/academy", label: "Academy" },
                 { href: "/about", label: "About" },
                 { href: "/contact", label: "Contact" },

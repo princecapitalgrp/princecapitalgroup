@@ -253,6 +253,7 @@
   }
 
   .pcg-nav-link {
+    white-space: nowrap;
     font-family: 'IBM Plex Sans', sans-serif;
     font-size: 0.8125rem;
     font-weight: 500;

@@ -18,6 +18,7 @@ import RegimeGallery from "./pages/RegimeGallery";
 import MapWall from "./pages/MapWall";
 import RegionalChamber from "./pages/RegionalChamber";
 import Research from "./pages/Research";
+import FxExposure from "./pages/FxExposure";
 
 function Router() {
   const [location] = useLocation();
@@ -33,6 +34,7 @@ function Router() {
           <Route path="/risk" component={Risk} />
           <Route path="/academy" component={Academy} />
           <Route path="/research" component={Research} />
+          <Route path="/fx-exposure" component={FxExposure} />
           <Route path="/waitlist" component={Waitlist} />
           <Route path="/macro-museum" component={MacroMuseum} />
           <Route path="/macro-museum/regime-gallery" component={RegimeGallery} />

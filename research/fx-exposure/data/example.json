@@ -1,0 +1,14 @@
+{
+ "home": "EUR",
+ "revenue": {
+  "EUR": 40,
+  "USD": 45,
+  "GBP": 15
+ },
+ "cost": {
+  "EUR": 75,
+  "USD": 12,
+  "GBP": 5
+ },
+ "ebitAtRisk95": 2.496505
+}
