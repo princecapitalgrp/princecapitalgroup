@@ -45,11 +45,12 @@ def test_trades_do_not_overlap(random_data):
     sig, _ = b.signals(random_data)
     for variant in b.VARIANTS:
         t = b.run(random_data, sig, variant)
-        assert len(t) > 5
+        assert len(t) >= 2      # B-fade trades about once every five years on noise
         assert (t["entry"].values[1:] > t["exit"].values[:-1]).all()
 
 
 def test_no_edge_is_found_in_pure_noise(random_data):
     sig, _ = b.signals(random_data)
-    t = b.run(random_data, sig, "B-fade")
+    t = b.run(random_data, sig, "A-fade")
+    assert len(t) > 30
     assert b.summarise(t, 10)["p_one_sided"] > b.ALPHA
