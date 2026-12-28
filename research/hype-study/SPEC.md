@@ -26,4 +26,9 @@ The increase in R-squared is always shown next to it.
 
 ## Deviations
 
-None yet.
+1. **ETF flows are missing.** No allowed source publishes them as data, and
+   Farside's table is behind a bot check. The code accepts `data/etf_flows.csv`.
+2. **Buybacks** use the 30-day version, because free market cap history covers
+   only the last year.
+3. **Added after seeing the results:** beta by half-sample, and without the five
+   biggest Bitcoin days, because the rolling beta jumped on single days.

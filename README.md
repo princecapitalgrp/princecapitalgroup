@@ -7,6 +7,10 @@ A modern, multi-page website for Prince Capital Group, built with React 19, Tail
 - **Production:** https://princecapitalgroup.vercel.app
 - **Custom Domain:** (Configure in Vercel dashboard)
 
+## 🔬 Research
+
+Four reproducible projects, including a negative backtest of our own system: [research/](research/README.md)
+
 ## 📋 Features
 
 ✅ **6 Complete Pages:**

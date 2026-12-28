@@ -75,4 +75,5 @@ trades. The smallest edge the test could have detected is reported, because
 
 ## Deviations
 
-None yet.
+No rule, threshold or cost was changed. One count was **added after seeing the
+results**: how many days survive each System B gate, because it traded so rarely.

@@ -1,0 +1,5 @@
+sample,timing,driver,effect_pct_per_sd,low95,high95,p,same_sign_both_halves,days,r2_btc_only,r2_with_drivers,passes
+full history,same day,buybacks,0.3785,0.02846,0.72854,0.03406,True,705,0.29003,0.29602,False
+full history,same day,funding,-0.18977,-0.68048,0.30095,0.44848,True,705,0.29003,0.29602,False
+full history,previous day,buybacks,0.29979,-0.02839,0.62798,0.07339,True,704,0.29214,0.29657,False
+full history,previous day,funding,-0.2159,-0.53023,0.09842,0.17822,True,704,0.29214,0.29657,False

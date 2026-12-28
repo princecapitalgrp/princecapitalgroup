@@ -57,6 +57,18 @@ def signals(d):
     return out, factors[ready]
 
 
+def gate_overlap(d):
+    """System B: how many days survive each gate in turn?"""
+    spread = (d["us2y"] - d["eur2y"]) * 100
+    z = (spread - spread.rolling(60).mean()) / spread.rolling(60).std()
+    s = np.sign(z)
+    extreme = z.abs() >= 2.0
+    turning = extreme & (s * spread.diff(5) < 0)
+    confirmed = turning & (s * d["us2y"].diff() < 0)
+    return pd.Series({"days with a z-score": z.notna().sum(), "z-score beyond 2.0": extreme.sum(),
+                      "and spread reverting": turning.sum(), "and US 2Y confirms": confirmed.sum()})
+
+
 def one_trade(d, t, side, stop, cost_multiple=1.0):
     """Signal at row t, enter at row t+1. Returns (exit row, gross, net), where
     1.0 means a gain equal to the planned risk."""
@@ -142,9 +154,10 @@ def main():
     results, trades = pd.DataFrame(results), pd.concat(all_trades)
     results["edge"] = (results["mean_net"] > 0) & (results["p_one_sided"] < ALPHA)
     results.round(6).to_csv(HERE / "results.csv", index=False)
-    trades.round(6).to_csv(HERE / "trades.csv", index=False)
+    trades.to_csv(HERE / "trades.csv", index=False, float_format="%.6f")
     print(f"{start.date()} to {d.index[-1].date()}")
     print((factors.mean() * 100).round(1).rename("% of days passed").to_string())
+    print("System B gates:", gate_overlap(d).to_dict())
     print(results.round(4).T.to_string())
     chart(trades, results, start, d.index[-1])
 
